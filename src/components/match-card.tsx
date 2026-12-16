@@ -1,7 +1,7 @@
 import { Match } from "@/db/match-db";
 import { UserIcon } from "./icons/user-icon";
 import { StopsLine } from "./icons/stops-line";
-import { Check, X } from "lucide-react";
+import { ThumbsUp, ThumbsDown } from "lucide-react";
 
 type MatchCardProps = Match & { onAdvance: () => void };
 
@@ -54,13 +54,13 @@ export function MatchCard({
           onClick={onAdvance}
           className="flex items-center justify-center bg-emerald-200 size-16 rounded-xl"
         >
-          <Check />
+          <ThumbsUp />
         </button>
         <button
           onClick={onAdvance}
           className="flex items-center justify-center bg-red-200 size-16 rounded-xl"
         >
-          <X />
+          <ThumbsDown />
         </button>
       </div>
     </div>
