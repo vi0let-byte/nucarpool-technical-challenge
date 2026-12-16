@@ -1,3 +1,6 @@
+/**
+ * A user icon. Built in Figma using the Lucide person icon.
+ */
 export function UserIcon() {
   return (
     <svg

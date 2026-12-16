@@ -1,3 +1,6 @@
+/**
+ * The red dots + line graphic used in the MatchCard component.
+ */
 export function StopsLine() {
   return (
     <svg
